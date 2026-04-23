@@ -1,0 +1,303 @@
+<div class="min-h-screen flex flex-col bg-bg-dark text-white selection:bg-primary selection:text-bg-dark">
+  <!-- Nav -->
+  <nav class="sticky top-0 z-50 brutal-border bg-bg-dark py-6 px-6 md:px-12 flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <div class="logo font-black text-2xl tracking-tighter uppercase">
+        DOCU<span class="bg-primary text-bg-dark px-2 py-0.5 rounded ml-1">GEN</span>
+      </div>
+    </div>
+    <div class="hidden md:flex gap-10 items-center text-xs font-bold uppercase tracking-widest text-white/50">
+      <a href="#features" class="hover:text-primary transition-colors">Features</a>
+      <a href="#about" class="hover:text-primary transition-colors">About</a>
+      <button (click)="waitlistSection.scrollIntoView({behavior: 'smooth'})" class="px-6 py-2 bg-primary text-bg-dark rounded-md hover:bg-white transition-all duration-300">
+        Join Waitlist
+      </button>
+    </div>
+  </nav>
+
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-24 px-6 md:px-12 overflow-hidden border-b border-border-dark">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-8 relative z-10">
+          <div class="animate-on-load opacity-0 inline-flex items-center gap-2 px-4 py-1.5 rounded-full brutal-border bg-white/5 text-white/40 text-[10px] font-bold uppercase tracking-[0.2em] mb-10">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            Private Beta 0.1
+          </div>
+          <h1 class="animate-on-load opacity-0 text-[12vw] md:text-[8vw] lg:text-[9vw] font-black leading-[0.82] mb-10 tracking-[-0.06em]">
+            DOCUMENTS<br/>
+            <span class="text-outline">REDEFINED</span><br/>
+            BY AI
+          </h1>
+          <p class="animate-on-load opacity-0 text-xl md:text-2xl text-white/60 mb-12 max-w-xl leading-snug font-light">
+            The first document architect that generates structured, data-driven reports, contracts, and decks from a single prompt. Professional grade, instantly.
+          </p>
+          <div class="animate-on-load opacity-0 flex flex-wrap gap-6">
+            <button (click)="waitlistSection.scrollIntoView({behavior: 'smooth'})" class="px-10 py-5 bg-primary text-bg-dark text-base font-black uppercase tracking-wider rounded-lg hover:scale-105 active:scale-95 transition-all duration-300">
+              Join Waitlist
+            </button>
+            <button class="px-10 py-5 bg-transparent text-white text-base font-black uppercase tracking-wider brutal-border rounded-lg hover:bg-white/5 transition-all duration-300">
+              Watch Demo
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 animate-on-load opacity-0 pb-12">
+          <!-- Stats Column -->
+          <div class="space-y-12 border-l border-border-dark pl-12 py-4">
+            <div class="stat-item flex flex-col">
+              <span class="text-5xl font-black text-primary tracking-tighter">12,402</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-white/30 mt-2 font-bold">Professionals Joined</span>
+            </div>
+            <div class="stat-item flex flex-col">
+              <span class="text-5xl font-black text-primary tracking-tighter">0.4s</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-white/30 mt-2 font-bold">Avg Gen Time</span>
+            </div>
+            <div class="stat-item flex flex-col">
+              <span class="text-5xl font-black text-primary tracking-tighter">24</span>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-white/30 mt-2 font-bold">Native Formats</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Large background watermark -->
+      <div class="absolute -bottom-20 -right-20 text-[30vw] font-black text-white/5 leading-none pointer-events-none select-none uppercase">
+        GEN
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="py-24 px-6 md:px-12 border-b border-border-dark bg-stone-950 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div class="demo-window w-full aspect-video bg-bg-dark flex flex-col shadow-2xl">
+            <div class="bg-accent/50 p-4 border-b border-border-dark flex items-center justify-between">
+              <div class="flex gap-2">
+                <div class="w-3 h-3 rounded-full bg-border-dark"></div>
+                <div class="w-3 h-3 rounded-full bg-border-dark"></div>
+                <div class="w-3 h-3 rounded-full bg-border-dark"></div>
+              </div>
+              <div class="text-[10px] font-mono text-white/20 uppercase tracking-widest">project.mdx — DocuGen Editor</div>
+              <div class="w-6"></div>
+            </div>
+            <div class="flex-grow grid grid-cols-2">
+              <div class="p-6 border-r border-border-dark font-mono text-xs text-white/40 space-y-2">
+                <p><span class="text-primary italic"># Introducing DocuGen</span></p>
+                <p>---</p>
+                <p><span class="text-white/60">layout:</span> landing-page</p>
+                <p><span class="text-white/60">theme:</span> bold-typography</p>
+                <p>---</p>
+                <p>&nbsp;</p>
+                <p>## The Future of Docs</p>
+                <p>Our engine parses markdown and injects high-fidelity components...</p>
+                <p>&nbsp;</p>
+                <p><span class="animate-pulse">|</span></p>
+              </div>
+              <div class="p-6 bg-white/5 overflow-hidden flex flex-col justify-center items-center">
+                <div class="w-full space-y-4">
+                  <div class="h-8 w-1/2 bg-primary/20 rounded brutal-border"></div>
+                  <div class="h-4 w-full bg-white/5 rounded"></div>
+                  <div class="h-4 w-3/4 bg-white/5 rounded"></div>
+                  <div class="h-24 w-full bg-primary/10 rounded brutal-border mt-4"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="text-primary text-xs font-black uppercase tracking-[0.3em] mb-4">Real-time Rendering</div>
+            <h2 class="text-4xl md:text-6xl font-black mb-8 leading-none tracking-tighter">FROM MARKDOWN<br/><span class="text-outline">TO PRODUCTION</span></h2>
+            <p class="text-white/60 text-lg font-light leading-relaxed mb-8">
+              DocuGen isn't just for PDFs. Our engine can turn standard <span class="text-white font-medium italic">.md</span> and <span class="text-white font-medium italic">.mdx</span> files into fully functional, high-performance websites instantly.
+            </p>
+            <ul class="space-y-4">
+              <li class="flex items-center gap-3 text-sm font-bold uppercase tracking-widest text-primary">
+                <mat-icon class="text-sm">check_circle</mat-icon>
+                React/MDX Integration
+              </li>
+              <li class="flex items-center gap-3 text-sm font-bold uppercase tracking-widest text-primary">
+                <mat-icon class="text-sm">check_circle</mat-icon>
+                Zero-config Deployment
+              </li>
+              <li class="flex items-center gap-3 text-sm font-bold uppercase tracking-widest text-primary">
+                <mat-icon class="text-sm">check_circle</mat-icon>
+                Dynamic Component Injection
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-32 px-6 md:px-12 brutal-border border-x-0">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+          <h2 class="text-6xl md:text-8xl font-black leading-none tracking-tighter">
+            BUILT FOR<br/>
+            <span class="text-primary">PRECISION</span>
+          </h2>
+          <p class="text-white/40 max-w-md text-lg leading-relaxed font-light">
+            DocuGen combines advanced LLMs with a rigid structure engine to ensure the documents you generate are both smart and compliant.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-1 border-t border-border-dark mb-1">
+          <!-- Feature 1 -->
+          <div class="feature-card opacity-0 py-16 pr-12 border-b md:border-b-0 md:border-r border-border-dark">
+            <div class="text-primary text-sm font-mono mb-8 font-bold">01</div>
+            <h3 class="text-3xl font-black mb-6 tracking-tight">Smart Templates</h3>
+            <p class="text-white/50 leading-relaxed font-light">
+              Our AI analyzes your brand voice and industry standards to suggest the perfect template structure.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card opacity-0 py-16 md:px-12 border-b md:border-b-0 md:border-r border-border-dark">
+            <div class="text-primary text-sm font-mono mb-8 font-bold">02</div>
+            <h3 class="text-3xl font-black mb-6 tracking-tight">Contextual Auto-fill</h3>
+            <p class="text-white/50 leading-relaxed font-light">
+              Connect your data sources, and let DocuGen handle the heavy lifting. It understands context, not just keywords.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card opacity-0 py-16 pl-12 border-b md:border-b-0">
+            <div class="text-primary text-sm font-mono mb-8 font-bold">03</div>
+            <h3 class="text-3xl font-black mb-6 tracking-tight">MDX to Web</h3>
+            <p class="text-white/50 leading-relaxed font-light">
+              Transform standard .md and .mdx files into production-ready websites. Zero-config deployment with dynamic component support.
+            </p>
+          </div>
+        </div>
+
+        <!-- Advanced Features Row -->
+        <div class="grid md:grid-cols-3 gap-1 border-t border-border-dark">
+          <div class="feature-card opacity-0 py-16 pr-12 border-b md:border-b-0 md:border-r border-border-dark">
+            <div class="text-primary text-sm font-mono mb-8 font-bold">04</div>
+            <h4 class="text-xl font-black mb-4 tracking-tight uppercase">Dynamic Data Injection</h4>
+            <p class="text-white/30 text-sm leading-relaxed font-light">
+              Seamlessly pipe data from PostgreSQL, MongoDB, or any REST API directly into your document variables without changing the underlying template structure.
+            </p>
+          </div>
+          <div class="feature-card opacity-0 py-16 md:px-12 border-b md:border-b-0 md:border-r border-border-dark">
+            <div class="text-primary text-sm font-mono mb-8 font-bold">05</div>
+            <h4 class="text-xl font-black mb-4 tracking-tight uppercase">Role-Based Logic</h4>
+            <p class="text-white/30 text-sm leading-relaxed font-light">
+              Define conditional blocks that toggle content based on the target audience (e.g., Technical vs. Executive summaries) within the same core generation prompt.
+            </p>
+          </div>
+          <div class="feature-card opacity-0 py-16 pl-12">
+            <div class="text-primary text-sm font-mono mb-8 font-bold">06</div>
+            <h4 class="text-xl font-black mb-4 tracking-tight uppercase">Compliance Guardrails</h4>
+            <p class="text-white/30 text-sm leading-relaxed font-light">
+              Audit-ready generation. Our platform cross-verifies every output against your pre-defined legal and regulatory frameworks to flag discrepancies in real-time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist Section -->
+    <section #waitlistSection id="waitlist" class="py-32 px-6 md:px-12 bg-bg-dark relative overflow-hidden">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+          <div>
+            <h2 class="text-6xl md:text-8xl font-black leading-none tracking-tighter mb-10">
+              JOIN THE<br/>
+              WAITLIST
+            </h2>
+            <p class="text-white/40 text-xl font-light leading-relaxed max-w-md">
+              Sign up for early access to the Private Beta. We're onboarding teams in batches to ensure maximum performance.
+            </p>
+          </div>
+
+          <div class="relative">
+            @if (!isSubmitted()) {
+              <div class="glass-panel p-10 rounded-xl relative z-10">
+                <form [formGroup]="waitlistForm" (ngSubmit)="onSubmit()" class="space-y-8">
+                  <div class="space-y-2">
+                    <label for="name" class="block text-[10px] uppercase tracking-[0.2em] font-bold text-white/40">Full Name</label>
+                    <input 
+                      id="name"
+                      type="text" 
+                      formControlName="name"
+                      placeholder="Enter your name"
+                      class="w-full px-6 py-5 bg-white/5 border border-border-dark rounded-md text-white placeholder:text-white/20 focus:outline-none focus:border-primary transition-all font-medium"
+                    >
+                  </div>
+                  <div class="space-y-2">
+                    <label for="email" class="block text-[10px] uppercase tracking-[0.2em] font-bold text-white/40">Business Email</label>
+                    <input 
+                      id="email"
+                      type="email" 
+                      formControlName="email"
+                      placeholder="jane@company.com"
+                      class="w-full px-6 py-5 bg-white/5 border border-border-dark rounded-md text-white placeholder:text-white/20 focus:outline-none focus:border-primary transition-all font-medium"
+                    >
+                  </div>
+                  <div class="space-y-2">
+                    <label for="role" class="block text-[10px] uppercase tracking-[0.2em] font-bold text-white/40">Your Expertise</label>
+                    <select 
+                      id="role"
+                      formControlName="role"
+                      class="w-full px-6 py-5 bg-white/5 border border-border-dark rounded-md text-white appearance-none focus:outline-none focus:border-primary transition-all font-medium cursor-pointer"
+                    >
+                      <option class="bg-bg-dark" value="Business Owner">Business Owner</option>
+                      <option class="bg-bg-dark" value="Developer">Developer</option>
+                      <option class="bg-bg-dark" value="Designer">Designer</option>
+                      <option class="bg-bg-dark" value="Content Creator">Content Creator</option>
+                      <option class="bg-bg-dark" value="Other">Other</option>
+                    </select>
+                  </div>
+
+                  <button 
+                    type="submit" 
+                    [disabled]="waitlistForm.invalid || isLoading()"
+                    class="w-full py-6 mt-4 bg-primary text-bg-dark font-black text-sm uppercase tracking-[0.2em] rounded-md hover:bg-white disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-300 flex items-center justify-center gap-2"
+                  >
+                    @if (isLoading()) {
+                      <span class="animate-spin h-4 w-4 border-2 border-bg-dark border-t-transparent rounded-full"></span>
+                      Syncing...
+                    } @else {
+                      Join Private Beta
+                    }
+                  </button>
+                </form>
+              </div>
+            } @else {
+              <div class="glass-panel p-16 rounded-xl text-center space-y-8 relative z-10">
+                <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-bg-dark mx-auto">
+                  <mat-icon class="text-4xl">check</mat-icon>
+                </div>
+                <h3 class="text-4xl font-black tracking-tighter">YOU'RE IN</h3>
+                <p class="text-white/40 font-light leading-relaxed">System confirmed. We've added your details to the queue. Watch your inbox for calibration instructions.</p>
+                <button (click)="isSubmitted.set(false)" class="text-primary font-black uppercase tracking-widest text-xs hover:text-white transition-colors">Apply for another team</button>
+              </div>
+            }
+            <!-- Neon glow behind form -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-primary/20 rounded-full blur-[120px] -z-10"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-16 px-6 md:px-12 bg-bg-dark border-t border-border-dark">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 items-center">
+      <div class="logo font-black text-3xl tracking-tighter uppercase text-white/20">
+        DOCUGEN
+      </div>
+      <div class="flex justify-center gap-10 text-[10px] font-black uppercase tracking-[0.3em] text-white/30">
+        <a href="https://x.com/docugen" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">X</a>
+        <a href="https://linkedin.com/company/docugen" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">LinkedIn</a>
+        <a href="https://discord.gg/docugen" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">Discord</a>
+        <a href="https://github.com/docugen" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">GitHub</a>
+      </div>
+      <div class="text-[10px] text-right font-black uppercase tracking-[0.1em] text-white/20">
+        &copy; 2024 DocuGen Systems. Version 0.1.0-Beta
+      </div>
+    </div>
+  </footer>
+</div>

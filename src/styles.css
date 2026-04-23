@@ -1,0 +1,63 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #00ff94; /* Neon Green */
+  --color-primary-dark: #00e685;
+  --color-accent: #1a1a1a; 
+  --color-bg-dark: #080808;
+  --color-border-dark: #333;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-white bg-bg-dark antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-sans font-black tracking-tighter uppercase;
+  }
+}
+
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #ffffff;
+  opacity: 0.3;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-accent/80 backdrop-blur-md border border-border-dark shadow-2xl;
+  }
+}
+
+.text-gradient {
+  @apply text-primary;
+}
+
+.feature-card {
+  @apply transition-all duration-500 ease-out;
+}
+
+.feature-card:hover {
+  @apply scale-[1.02] border-primary/50;
+  box-shadow: 0 0 40px rgba(0, 255, 148, 0.1);
+}
+
+.demo-window {
+  @apply rounded-xl overflow-hidden relative border border-border-dark bg-accent/80 backdrop-blur-md shadow-2xl;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
